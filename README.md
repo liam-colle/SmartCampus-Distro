@@ -78,6 +78,12 @@ and Ctrl+Alt+F2 then gives a login prompt.
 
 After editing a settings file, run `sudo sc-os-apply`.
 
+## Language
+
+A new central server starts in French (`DEFAULT_LOCALE=fr` in `/etc/sc-os/central-server.env`); the console, the mails and the door
+units and Faculty screens follow it. To start in English, set `SC_LOCALE=en` in the environment of the first boot. On a machine that
+is already installed, edit the line in `/etc/sc-os/central-server.env` (it is only written once), then run `sc-os-apply`.
+
 ## Updates
 
 `sc-update` keeps two things current and shows the progress on the Plymouth

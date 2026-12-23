@@ -38,6 +38,8 @@ create_server_env() {
 APP_URL=http://$(hostname):3000
 ALLOWED_ORIGINS=
 CAMPUS_TIMEZONE=Europe/Paris
+# Language of the console, the mails and the door units: en or fr. Change it here, then: sc-os-apply
+DEFAULT_LOCALE=${SC_LOCALE:-fr}
 TWO_FACTOR_KEY=$(openssl rand -base64 32)
 SEED_ADMIN_EMAIL=admin@smartcampus.local
 SEED_ADMIN_NAME=Administrator
